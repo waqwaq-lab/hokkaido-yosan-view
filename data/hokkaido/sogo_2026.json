@@ -1,0 +1,563 @@
+[
+{
+"no": 1,
+"name": "総合政策管理費",
+"amount": 4200675,
+"tokutei": 800680,
+"ippan": 3399995,
+"page": 3,
+"moku": [
+{
+"name": "総合政策総務費",
+"amount": 3916938,
+"tokutei": 800680,
+"ippan": 3116258,
+"page": 3,
+"jigyo": [
+{
+"name": "職員費",
+"amount": 3657380,
+"page": 3
+},
+{
+"name": "道政苦情審査費",
+"amount": 8709,
+"page": 3
+},
+{
+"name": "総務管理諸費",
+"amount": 239376,
+"page": 3
+},
+{
+"name": "公共事業事務費",
+"amount": 11448,
+"page": 3
+},
+{
+"name": "補助事業事務費",
+"amount": 25,
+"page": 3
+}
+]
+},
+{
+"name": "秘書費",
+"amount": 15541,
+"tokutei": 0,
+"ippan": 15541,
+"page": 3,
+"jigyo": [
+{
+"name": "秘書業務費",
+"amount": 15541,
+"page": 3
+}
+]
+},
+{
+"name": "広報費",
+"amount": 265922,
+"tokutei": 0,
+"ippan": 265922,
+"page": 3,
+"jigyo": [
+{
+"name": "広報活動推進費",
+"amount": 264249,
+"page": 3
+},
+{
+"name": "報道関係連絡費",
+"amount": 1673,
+"page": 3
+}
+]
+},
+{
+"name": "広聴費",
+"amount": 2274,
+"tokutei": 0,
+"ippan": 2274,
+"page": 3,
+"jigyo": [
+{
+"name": "広聴活動促進費",
+"amount": 2274,
+"page": 3
+}
+]
+}
+]
+},
+{
+"no": 2,
+"name": "官民連携推進費",
+"amount": 1292532,
+"tokutei": 584,
+"ippan": 1291948,
+"page": 3,
+"moku": [
+{
+"name": "官民連携推進費",
+"amount": 1292532,
+"tokutei": 584,
+"ippan": 1291948,
+"page": 3,
+"jigyo": [
+{
+"name": "官民連携推進事業費",
+"amount": 1292532,
+"page": 3
+}
+]
+}
+]
+},
+{
+"no": 3,
+"name": "政策費",
+"amount": 6430,
+"tokutei": 0,
+"ippan": 6430,
+"page": 3,
+"moku": [
+{
+"name": "政策企画費",
+"amount": 6430,
+"tokutei": 0,
+"ippan": 6430,
+"page": 3,
+"jigyo": [
+{
+"name": "政策調整諸費",
+"amount": 6430,
+"page": 3
+}
+]
+}
+]
+},
+{
+"no": 4,
+"name": "計画費",
+"amount": 20451623,
+"tokutei": 5352284,
+"ippan": 15099339,
+"page": 4,
+"moku": [
+{
+"name": "計画推進費",
+"amount": 2694792,
+"tokutei": 2683439,
+"ippan": 11353,
+"page": 4,
+"jigyo": [
+{
+"name": "総合計画費",
+"amount": 2742,
+"page": 4
+},
+{
+"name": "北海道特定特別総合開発事業推進費",
+"amount": 2685279,
+"page": 4
+},
+{
+"name": "社会資本整備推進費",
+"amount": 2776,
+"page": 4
+},
+{
+"name": "国費予算関係促進費",
+"amount": 3995,
+"page": 4
+}
+]
+},
+{
+"name": "土地水総合対策費",
+"amount": 88306,
+"tokutei": 417,
+"ippan": 87889,
+"page": 4,
+"jigyo": [
+{
+"name": "国土利用計画推進費",
+"amount": 249,
+"page": 4
+},
+{
+"name": "土地利用規制等対策費",
+"amount": 13804,
+"page": 4
+},
+{
+"name": "地価調査費",
+"amount": 73836,
+"page": 4
+},
+{
+"name": "土地水総合調査費",
+"amount": 417,
+"page": 4
+}
+]
+},
+{
+"name": "統計管理費",
+"amount": 31177,
+"tokutei": 31177,
+"ippan": 0,
+"page": 4,
+"jigyo": [
+{
+"name": "統計調整費",
+"amount": 31177,
+"page": 4
+}
+]
+},
+{
+"name": "統計費",
+"amount": 1021251,
+"tokutei": 1021251,
+"ippan": 0,
+"page": 4,
+"jigyo": [
+{
+"name": "委託統計費",
+"amount": 1021251,
+"page": 4
+}
+]
+},
+{
+"name": "科学技術振興費",
+"amount": 16616097,
+"tokutei": 1616000,
+"ippan": 15000097,
+"page": 4,
+"jigyo": [
+{
+"name": "研究開発推進事業費",
+"amount": 23075,
+"page": 4
+},
+{
+"name": "科学技術振興事業費補助金",
+"amount": 28709,
+"page": 4
+},
+{
+"name": "総合研究機構運営支援費",
+"amount": 16564313,
+"page": 4
+}
+]
+}
+]
+},
+{
+"no": 5,
+"name": "国際交流費",
+"amount": 544370,
+"tokutei": 158557,
+"ippan": 385813,
+"page": 4,
+"moku": [
+{
+"name": "国際交流推進費",
+"amount": 432428,
+"tokutei": 87052,
+"ippan": 345376,
+"page": 4,
+"jigyo": [
+{
+"name": "国際交流推進費",
+"amount": 265578,
+"page": 4
+},
+{
+"name": "国際交流団体活動推進費",
+"amount": 128387,
+"page": 4
+},
+{
+"name": "未来人財応援基金積立金",
+"amount": 15179,
+"page": 4
+},
+{
+"name": "未来人財応援事業費",
+"amount": 23284,
+"page": 4
+}
+]
+},
+{
+"name": "外務事務費",
+"amount": 111942,
+"tokutei": 71505,
+"ippan": 40437,
+"page": 4,
+"jigyo": [
+{
+"name": "旅券事務費",
+"amount": 111942,
+"page": 4
+}
+]
+}
+]
+},
+{
+"no": 6,
+"name": "地域創生費",
+"amount": 7639142,
+"tokutei": 1677028,
+"ippan": 5962114,
+"page": 4,
+"moku": [
+{
+"name": "地域戦略費",
+"amount": 1841258,
+"tokutei": 886366,
+"ippan": 954892,
+"page": 4,
+"jigyo": [
+{
+"name": "地方創生対策推進費",
+"amount": 1841258,
+"page": 4
+}
+]
+},
+{
+"name": "地域政策費",
+"amount": 5797884,
+"tokutei": 790662,
+"ippan": 5007222,
+"page": 4,
+"jigyo": [
+{
+"name": "地域政策総合推進費",
+"amount": 222,
+"page": 4
+},
+{
+"name": "地域づくり推進費",
+"amount": 4873099,
+"page": 4
+},
+{
+"name": "特定地域政策推進費",
+"amount": 245031,
+"page": 4
+},
+{
+"name": "地域情報化推進対策費",
+"amount": 80028,
+"page": 4
+},
+{
+"name": "情報通信格差対策事業費補助金",
+"amount": 599504,
+"page": 4
+}
+]
+}
+]
+},
+{
+"no": 7,
+"name": "地域行政費",
+"amount": 2862169,
+"tokutei": 2834502,
+"ippan": 27667,
+"page": 5,
+"moku": [
+{
+"name": "市町村振興奨励費",
+"amount": 2862169,
+"tokutei": 2834502,
+"ippan": 27667,
+"page": 5,
+"jigyo": [
+{
+"name": "市町村振興宝くじ交付金",
+"amount": 2810000,
+"page": 5
+},
+{
+"name": "住民基本台帳ネットワークシステム推進費",
+"amount": 3529,
+"page": 5
+},
+{
+"name": "市町村行財政運営調整費",
+"amount": 20128,
+"page": 5
+},
+{
+"name": "夕張市財政再生支援対策費補助金",
+"amount": 4750,
+"page": 5
+},
+{
+"name": "自衛官等募集費",
+"amount": 691,
+"page": 5
+},
+{
+"name": "行政連携推進事業費",
+"amount": 23071,
+"page": 5
+}
+]
+}
+]
+},
+{
+"no": 8,
+"name": "交通政策費",
+"amount": 46675834,
+"tokutei": 43917752,
+"ippan": 2758082,
+"page": 5,
+"moku": [
+{
+"name": "交通企画費",
+"amount": 46675834,
+"tokutei": 43917752,
+"ippan": 2758082,
+"page": 5,
+"jigyo": [
+{
+"name": "交通対策調整費",
+"amount": 1568355,
+"page": 5
+},
+{
+"name": "バス運行対策・利用促進費",
+"amount": 1389367,
+"page": 5
+},
+{
+"name": "運輸事業振興費",
+"amount": 939621,
+"page": 5
+},
+{
+"name": "道南いさりび鉄道株式会社補助金",
+"amount": 73400,
+"page": 5
+},
+{
+"name": "北海道新幹線鉄道整備事業費負担金",
+"amount": 42680187,
+"page": 5
+},
+{
+"name": "北海道新幹線建設等促進費",
+"amount": 24904,
+"page": 5
+}
+]
+}
+]
+},
+{
+"no": 9,
+"name": "航空港湾費",
+"amount": 8493257,
+"tokutei": 3475676,
+"ippan": 5017581,
+"page": 5,
+"moku": [
+{
+"name": "航空港湾費",
+"amount": 5963226,
+"tokutei": 1126406,
+"ippan": 4836820,
+"page": 5,
+"jigyo": [
+{
+"name": "航空振興基金積立金",
+"amount": 8046,
+"page": 5
+},
+{
+"name": "国直轄空港整備事業費負担金",
+"amount": 776546,
+"page": 5
+},
+{
+"name": "空港管理費",
+"amount": 1498688,
+"page": 5
+},
+{
+"name": "航空ネットワーク形成推進費",
+"amount": 166510,
+"page": 5
+},
+{
+"name": "新千歳空港国際拠点空港化推進費",
+"amount": 1256803,
+"page": 5
+},
+{
+"name": "空港運営戦略推進事業費",
+"amount": 6130,
+"page": 5
+},
+{
+"name": "主要港調査費",
+"amount": 5936,
+"page": 5
+},
+{
+"name": "苫小牧港管理組合負担金",
+"amount": 1227437,
+"page": 5
+},
+{
+"name": "石狩湾新港管理組合負担金",
+"amount": 1000417,
+"page": 5
+},
+{
+"name": "海上ネットワーク形成推進費",
+"amount": 16713,
+"page": 5
+}
+]
+},
+{
+"name": "空港建設費",
+"amount": 2530031,
+"tokutei": 2349270,
+"ippan": 180761,
+"page": 5,
+"jigyo": [
+{
+"name": "空港公共事業費",
+"amount": 2310000,
+"page": 5
+},
+{
+"name": "空港単独事業費",
+"amount": 158018,
+"page": 5
+},
+{
+"name": "空港整備費補助金",
+"amount": 62013,
+"page": 5
+}
+]
+}
+]
+}
+]
