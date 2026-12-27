@@ -37,10 +37,10 @@ test('試算: 何もしなければ不足がそのまま残り、強めるほど
   assert.deepEqual([estimateEffects({ ...MEASURE_DEFAULTS, reserve: 250 }).shortage2035, estimateEffects({ ...MEASURE_DEFAULTS, reserve: 250 }).filledIn], [0, 2035]);
 });
 
-test('日付・更新の記録・出典があり、主なビューの基金の次に出る', () => {
+test('日付・更新の記録・出典があり、主なビューの先頭に出る', () => {
   assert.match(ISSUES_DATES.writtenOn, /^\d{4}年\d{1,2}月\d{1,2}日$/);
   assert.ok(REVISIONS.length > 0 && COMPARISONS.every(c => c.values.length === COMPARED.length));
   assert.ok(ISSUE_SOURCES.flatMap(g => g.items).every(s => /^https:\/\/www\.(pref\.hokkaido\.lg|soumu\.go)\.jp\//.test(s.url)));
   assert.deepEqual(SECONDARY_PAGES.map(p => p.href), ['/affiliates']);
-  assert.deepEqual(PRIMARY_PAGES.slice(-3).map(p => p.href), ['/funds', '/issues', '/analyze']);
+  assert.deepEqual(PRIMARY_PAGES.map(p => p.href), ['/issues', '/budget-sankey', '/project-bubble', '/quality', '/funds', '/analyze']);
 });
